@@ -176,9 +176,6 @@ ro.vendor.audio.dolby.surround.enable=true
 ro.vendor.extension_library=libqti-perfd-client.so
 vendor.perf.framepacing.enable=1
 
-# Qcomd
-persist.vendor.qcomsysd.enabled=1
-
 # Radio
 persist.dbg.volte_avail_ovr=1
 persist.dbg.vt_avail_ovr=1
