@@ -157,6 +157,7 @@ debug.sf.late.sf.duration.180=7777777
 debug.sf.late.sf.duration.60=15666666
 debug.sf.late.sf.duration.90=16111111
 debug.sf.late.sf.duration=15666666
+debug.sf.layer_caching_active_layer_timeout_ms=1000
 debug.sf.predict_hwc_composition_strategy=0
 debug.sf.set_idle_timer_ms=1100
 debug.sf.treat_170m_as_sRGB=1
