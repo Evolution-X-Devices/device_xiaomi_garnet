@@ -145,6 +145,7 @@ debug.sf.enable_gl_backpressure=1
 debug.sf.enable_hwc_vds=1
 debug.sf.enable_transaction_tracing=false
 debug.sf.hw=0
+debug.sf.latch_unsignaled=0
 debug.sf.late.app.duration.120=11666666
 debug.sf.late.app.duration.144=10111110
 debug.sf.late.app.duration.180=7888888
