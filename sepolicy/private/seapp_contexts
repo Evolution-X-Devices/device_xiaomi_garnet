@@ -1,2 +1,4 @@
 # Euicc
 user=system seinfo=platform isPrivApp=true name=com.xiaomi.mtb domain=esimswitcher_app type=system_app_data_file levelFrom=all
+# Xiaomi parts
+user=system seinfo=platform name=org.lineageos.settings domain=devicesettings_app type=system_app_data_file
