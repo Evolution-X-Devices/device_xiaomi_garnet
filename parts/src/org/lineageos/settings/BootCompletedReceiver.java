@@ -27,6 +27,7 @@ import android.os.UserHandle;
 import android.provider.Settings;
 import android.util.Log;
 
+import org.lineageos.settings.charge.ChargeBoostUtils;
 import org.lineageos.settings.thermal.ThermalUtils;
 
 public class BootCompletedReceiver extends BroadcastReceiver {
@@ -66,5 +67,8 @@ public class BootCompletedReceiver extends BroadcastReceiver {
 
         // Start Thermal Management Services
         ThermalUtils.getInstance(context).startService();
+
+        // Restore the wired charge boost and keep it applied across charger plug-ins
+        ChargeBoostUtils.INSTANCE.startService(context);
     }
 }
