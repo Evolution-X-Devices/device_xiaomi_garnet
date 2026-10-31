@@ -36,6 +36,13 @@ class SummaryProvider : ContentProvider() {
                     R.string.tile_off
                 }
             )
+            METHOD_CHARGE_BOOST -> context.getString(
+                if (ChargeBoostUtils.isSupported() && ChargeBoostUtils.isEnabled(context)) {
+                    R.string.tile_on
+                } else {
+                    R.string.tile_off
+                }
+            )
             METHOD_SATURATION -> "${SaturationUtils.get(context)}%"
             else -> return null
         }
@@ -61,5 +68,6 @@ class SummaryProvider : ContentProvider() {
         private const val KEY_SUMMARY = "com.android.settings.summary"
         private const val METHOD_THERMAL = "thermalSummary"
         private const val METHOD_SATURATION = "saturationSummary"
+        private const val METHOD_CHARGE_BOOST = "chargeBoostSummary"
     }
 }
